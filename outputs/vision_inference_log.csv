@@ -1,0 +1,8 @@
+timestamp_utc,endpoint,filename,content_type,status,top1_class,top1_confidence,inference_time_ms
+2026-06-09T01:29:18.506113+00:00,/classify-image,Nguyen_Sy_Quang_Huy.jpg,image/jpeg,ok,lipstick,0.252339,26.557
+2026-06-09T01:29:19.714157+00:00,/classify-image,Nguyen_Sy_Quang_Huy.jpg,image/jpeg,ok,lipstick,0.252339,25.34
+2026-06-09T01:29:19.764159+00:00,/classify-image,Nguyen_Sy_Quang_Huy.jpg,image/jpeg,ok,lipstick,0.252339,26.721
+2026-06-09T01:29:21.287298+00:00,/classify-image,Nguyen_Sy_Quang_Huy.jpg,image/jpeg,ok,lipstick,0.252339,23.863
+2026-06-09T01:45:16.723060+00:00,/classify-image,Nguyen_Dinh_Tai.jpg,image/jpeg,ok,abaya,0.099198,15.761
+2026-06-09T01:57:44.189892+00:00,/classify-image,Dinh_Van_Tan_Luong.jpg,image/jpeg,ok,bow tie,0.179888,10.635
+2026-06-09T01:58:38.117600+00:00,/classify-image,Nguyen_Dinh_Tai.jpg,image/jpeg,ok,abaya,0.099198,28.5
